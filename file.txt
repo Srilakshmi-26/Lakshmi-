@@ -1,0 +1,2 @@
+This is my first Git repository.
+Created using Git on Mac.
